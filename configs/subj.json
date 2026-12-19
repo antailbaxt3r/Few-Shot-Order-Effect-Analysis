@@ -1,0 +1,24 @@
+{
+  "extends": "study.json",
+  "dataset": "SetFit/subj",
+  "labels": [
+    " objective",
+    " subjective"
+  ],
+  "task": {
+    "tag": "subj",
+    "files": {
+      "train": "train.jsonl",
+      "validation": "test.jsonl"
+    },
+    "text_column": "text",
+    "label_names": [
+      "objective",
+      "subjective"
+    ],
+    "fields": [
+      "Input",
+      "Type"
+    ]
+  }
+}

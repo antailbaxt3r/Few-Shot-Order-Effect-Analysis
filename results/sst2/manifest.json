@@ -1,0 +1,249 @@
+{
+ "profile": "full",
+ "models": [
+  "Qwen/Qwen2.5-1.5B",
+  "Qwen/Qwen2.5-0.5B"
+ ],
+ "demo_seeds": [
+  17,
+  42,
+  91,
+  17,
+  42,
+  91
+ ],
+ "query_split": "evaluation",
+ "n_reviews": 300,
+ "groups": [
+  {
+   "fingerprint": "4a561863bb646606540480483e017a9e34c02382f751520eaae3bf7ffc9f4df6",
+   "model": "Qwen/Qwen2.5-1.5B",
+   "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+   "precision": "float32",
+   "demo_seed": 17,
+   "demos": {
+    "A": {
+     "id": "train-21211",
+     "label": 0,
+     "text_sha256": "8af492099e4cbe1ec06f27f193026575d079bba54d4813c118b0eccc7afbf55d"
+    },
+    "B": {
+     "id": "train-54501",
+     "label": 0,
+     "text_sha256": "94fb417ec6ca12eb1e9b62904b9fcb21304373c5f05c5d190d99d450e141639b"
+    },
+    "C": {
+     "id": "train-38101",
+     "label": 1,
+     "text_sha256": "cea3b53c0de684e5ad0f795cdac950c4ec4b5b7d0f2c7bd9a6ad195a85646a54"
+    },
+    "D": {
+     "id": "train-4591",
+     "label": 1,
+     "text_sha256": "7b8e23a2d27b9354dbb5a6615beb62f6f2f4ca85298325fb045b1d11deecf0a3"
+    }
+   },
+   "n_queries": 300
+  },
+  {
+   "fingerprint": "1644ba2791178209c2558203a81608209a0038e424b2db786c70a8dba2fd2819",
+   "model": "Qwen/Qwen2.5-1.5B",
+   "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+   "precision": "float32",
+   "demo_seed": 42,
+   "demos": {
+    "A": {
+     "id": "train-65920",
+     "label": 0,
+     "text_sha256": "8451fdbf9c8fdeccc990036b41f15e426a51b5996c396ef3ee0b481a3144b9fd"
+    },
+    "B": {
+     "id": "train-57074",
+     "label": 0,
+     "text_sha256": "1b14f7aadf85de5dabc99c2263d92f8d81bcbc526676fa94a8b6ccd180efab98"
+    },
+    "C": {
+     "id": "train-27795",
+     "label": 1,
+     "text_sha256": "27d6b01dc459e4ef72a9914c76632958b43c3b93b8084e2824f4a533ed4e1383"
+    },
+    "D": {
+     "id": "train-23577",
+     "label": 1,
+     "text_sha256": "3e0cef438e91aaa2509145e6211bdad1d2303e072d00c04d11807d2db4df1c45"
+    }
+   },
+   "n_queries": 300
+  },
+  {
+   "fingerprint": "3ac008039f866ac5e801c7276756c772c5feaec54e66509e225d03662f25ab1d",
+   "model": "Qwen/Qwen2.5-1.5B",
+   "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+   "precision": "float32",
+   "demo_seed": 91,
+   "demos": {
+    "A": {
+     "id": "train-62551",
+     "label": 0,
+     "text_sha256": "a9c27bd2ff59533101246b5c535f41b00a1cfb80606fc78bc222475058269171"
+    },
+    "B": {
+     "id": "train-64506",
+     "label": 0,
+     "text_sha256": "951b50ad30e3e617cb88f7c11c472f6851c7dc956c15e8207145d681fdc59d54"
+    },
+    "C": {
+     "id": "train-17329",
+     "label": 1,
+     "text_sha256": "c5d744977cf8b51e1dfd8ba4178bc6913ecbf3475b7fc4fb1c0213ffa74686e6"
+    },
+    "D": {
+     "id": "train-9873",
+     "label": 1,
+     "text_sha256": "ba31f2f135198db838ac59f4fa1880981eadc5423af590249d3355a6fd603f26"
+    }
+   },
+   "n_queries": 300
+  },
+  {
+   "fingerprint": "6040a6614cb7aadac6119a01d11615397849f2e157d84b4e4da849c5f5fe7737",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "model_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+   "precision": "float32",
+   "demo_seed": 17,
+   "demos": {
+    "A": {
+     "id": "train-21211",
+     "label": 0,
+     "text_sha256": "8af492099e4cbe1ec06f27f193026575d079bba54d4813c118b0eccc7afbf55d"
+    },
+    "B": {
+     "id": "train-54501",
+     "label": 0,
+     "text_sha256": "94fb417ec6ca12eb1e9b62904b9fcb21304373c5f05c5d190d99d450e141639b"
+    },
+    "C": {
+     "id": "train-38101",
+     "label": 1,
+     "text_sha256": "cea3b53c0de684e5ad0f795cdac950c4ec4b5b7d0f2c7bd9a6ad195a85646a54"
+    },
+    "D": {
+     "id": "train-4591",
+     "label": 1,
+     "text_sha256": "7b8e23a2d27b9354dbb5a6615beb62f6f2f4ca85298325fb045b1d11deecf0a3"
+    }
+   },
+   "n_queries": 300
+  },
+  {
+   "fingerprint": "1473a2a76a729eb676b2830525e43a640f77202558f5a2fe0b116c6e3b4ac140",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "model_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+   "precision": "float32",
+   "demo_seed": 42,
+   "demos": {
+    "A": {
+     "id": "train-65920",
+     "label": 0,
+     "text_sha256": "8451fdbf9c8fdeccc990036b41f15e426a51b5996c396ef3ee0b481a3144b9fd"
+    },
+    "B": {
+     "id": "train-57074",
+     "label": 0,
+     "text_sha256": "1b14f7aadf85de5dabc99c2263d92f8d81bcbc526676fa94a8b6ccd180efab98"
+    },
+    "C": {
+     "id": "train-27795",
+     "label": 1,
+     "text_sha256": "27d6b01dc459e4ef72a9914c76632958b43c3b93b8084e2824f4a533ed4e1383"
+    },
+    "D": {
+     "id": "train-23577",
+     "label": 1,
+     "text_sha256": "3e0cef438e91aaa2509145e6211bdad1d2303e072d00c04d11807d2db4df1c45"
+    }
+   },
+   "n_queries": 300
+  },
+  {
+   "fingerprint": "2a9bd60d708b0ba5acc7af62fbf448da62de0cac99fdc917bcbe61ebc3660db8",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "model_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+   "precision": "float32",
+   "demo_seed": 91,
+   "demos": {
+    "A": {
+     "id": "train-62551",
+     "label": 0,
+     "text_sha256": "a9c27bd2ff59533101246b5c535f41b00a1cfb80606fc78bc222475058269171"
+    },
+    "B": {
+     "id": "train-64506",
+     "label": 0,
+     "text_sha256": "951b50ad30e3e617cb88f7c11c472f6851c7dc956c15e8207145d681fdc59d54"
+    },
+    "C": {
+     "id": "train-17329",
+     "label": 1,
+     "text_sha256": "c5d744977cf8b51e1dfd8ba4178bc6913ecbf3475b7fc4fb1c0213ffa74686e6"
+    },
+    "D": {
+     "id": "train-9873",
+     "label": 1,
+     "text_sha256": "ba31f2f135198db838ac59f4fa1880981eadc5423af590249d3355a6fd603f26"
+    }
+   },
+   "n_queries": 300
+  }
+ ],
+ "data_fingerprint": "ab492905efd55cd25ecf19e09c87668424467dd795726e92d11e36608f2ffa8c",
+ "split_checksum": "0c33a9e996dcd720298e885424652dce32341c957d3db445a9551c0e134a54ad",
+ "dataset": "stanfordnlp/sst2",
+ "dataset_revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+ "exclusions": {
+  "conflicting_duplicates_removed": 10,
+  "duplicates_removed_within_train": 366,
+  "demo_candidates_too_short": 23681,
+  "demo_candidates_too_long": 230
+ },
+ "pins": {
+  "dataset": {
+   "stanfordnlp/sst2": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb"
+  },
+  "models": {
+   "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+   "Qwen/Qwen2.5-1.5B": "8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  "precision": "float32"
+ },
+ "source_sha256": "2374d17fd33ae1ba7b8ab361805c8b08cf847b1f61e4e59d354a7027b91a02a4",
+ "labels": [
+  " negative",
+  " positive"
+ ],
+ "calibration_text": "N/A",
+ "seeds": {
+  "data_seed": 20261218,
+  "demo_seeds": [
+   17,
+   42,
+   91
+  ],
+  "bootstrap_seed": 31415
+ },
+ "scope": {
+  "profile": "full",
+  "label": "full",
+  "prefix": "",
+  "synthetic": false,
+  "final": true
+ },
+ "analysis_settings": {
+  "bootstrap_seed": 31415,
+  "bootstrap_replicates": 2000,
+  "tie_label": 0,
+  "analysis_version": "analysis-v1"
+ },
+ "analysis_fingerprint": "5a21858b08dc7fb00b291557768ffe35093729e54b22d501cf22036954de389d",
+ "created_at": "2026-12-18T17:03:59+00:00"
+}

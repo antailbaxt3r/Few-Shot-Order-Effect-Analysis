@@ -1,0 +1,23 @@
+{
+  "extends": "study.json",
+  "labels": [
+    " bad",
+    " good"
+  ],
+  "task": {
+    "tag": "sst2w1",
+    "files": {
+      "train": "data/train-00000-of-00001.parquet",
+      "validation": "data/validation-00000-of-00001.parquet"
+    },
+    "text_column": "sentence",
+    "label_names": [
+      "negative",
+      "positive"
+    ],
+    "fields": [
+      "Review",
+      "Sentiment"
+    ]
+  }
+}

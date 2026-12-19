@@ -1,0 +1,6 @@
+model,prompts,scoring_minutes,prompts_per_s,max_vram_gb,largest_self_check_difference
+HuggingFaceTB/SmolLM2-1.7B,86688,11.2,126.992,13.558,5.1e-06
+Qwen/Qwen2.5-0.5B,288960,15.6,342.4045,2.652,9.06e-06
+Qwen/Qwen2.5-1.5B,505680,63.9,155.4855,9.106,1.04e-05
+Qwen/Qwen2.5-3B,86688,16.5,86.407,13.602,8.27e-06
+Qwen/Qwen2.5-7B,86688,34.7,41.5185,31.939,9.01e-06

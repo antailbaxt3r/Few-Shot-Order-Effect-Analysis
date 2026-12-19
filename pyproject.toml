@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "order-effect"
+version = "1.0.0"
+description = "Can reversing a prompt reduce few-shot order sensitivity? A controlled study of small language models."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+gpu = ["torch", "transformers==4.57.3", "datasets>=4.0,<5", "huggingface_hub>=0.34,<1.0", "safetensors"]
+dev = ["pytest>=8", "nbformat>=5.9", "ruff>=0.5"]
+
+[tool.setuptools]
+packages = ["order_effect"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = [
+    "gpu: real-model smoke checks that need a CUDA GPU and downloads (deselect with -m 'not gpu')",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E741", "B905"]

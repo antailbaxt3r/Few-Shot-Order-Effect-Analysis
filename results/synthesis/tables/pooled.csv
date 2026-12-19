@@ -1,0 +1,21 @@
+scope,metric,cells,mean_diff_pp,lower,upper,cells_negative,cells_interval_below_0,cells_interval_above_0
+"4-shot, all models and datasets",disagreement,20,-3.0931756,-3.3753346,-2.8027275,19,19,1
+"4-shot, all models and datasets",accuracy,20,0.29577295,0.14929443,0.45172368,5,1,4
+every cell,disagreement,30,-3.6162281,-3.8768914,-3.3382933,29,29,1
+every cell,accuracy,30,-0.083078368,-0.20580532,0.036869834,8,3,5
+"4-shot, accuracy at least 60% (added after seeing results)",disagreement,11,-2.8797109,-3.2302163,-2.54251,11,11,0
+"4-shot, accuracy at least 60% (added after seeing results)",accuracy,11,0.48490338,0.29865988,0.67744465,1,0,4
+"4-shot, SmolLM2-1.7B",disagreement,4,-5.4421508,-6.9045793,-4.1299176,4,4,0
+"4-shot, SmolLM2-1.7B",accuracy,4,0.53552738,-0.031312903,1.1223354,0,0,2
+"4-shot, Qwen2.5-0.5B",disagreement,4,-2.1163442,-2.852838,-1.3833819,3,3,1
+"4-shot, Qwen2.5-0.5B",accuracy,4,0.23309179,-0.080058122,0.56750679,1,0,0
+"4-shot, Qwen2.5-1.5B",disagreement,4,-1.9294445,-2.3729716,-1.5233427,4,4,0
+"4-shot, Qwen2.5-1.5B",accuracy,4,-0.17844203,-0.32461051,-0.021819897,3,1,0
+"4-shot, Qwen2.5-3B",disagreement,4,-4.1078482,-5.0529894,-3.2019217,4,4,0
+"4-shot, Qwen2.5-3B",accuracy,4,0.66163446,0.33318237,1.0157256,0,0,1
+"4-shot, Qwen2.5-7B",disagreement,4,-1.8700903,-2.2735887,-1.4651611,4,4,0
+"4-shot, Qwen2.5-7B",accuracy,4,0.22705314,-0.016616345,0.46588416,1,0,1
+"8-shot, Qwen2.5-1.5B",disagreement,4,-3.5455539,-4.2552309,-2.9391062,4,4,0
+"8-shot, Qwen2.5-1.5B",accuracy,4,-1.0436795,-1.4048938,-0.74433374,2,1,0
+"16-shot, Qwen2.5-1.5B",disagreement,4,-7.8452531,-9.2120838,-6.6960384,4,4,0
+"16-shot, Qwen2.5-1.5B",accuracy,4,-1.0887681,-1.4846266,-0.67559883,1,1,1

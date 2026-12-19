@@ -1,0 +1,24 @@
+{
+  "extends": "study.json",
+  "dataset": "nyu-mll/glue",
+  "labels": [
+    " unacceptable",
+    " acceptable"
+  ],
+  "task": {
+    "tag": "cola",
+    "files": {
+      "train": "cola/train-00000-of-00001.parquet",
+      "validation": "cola/validation-00000-of-00001.parquet"
+    },
+    "text_column": "sentence",
+    "label_names": [
+      "unacceptable",
+      "acceptable"
+    ],
+    "fields": [
+      "Sentence",
+      "Acceptability"
+    ]
+  }
+}

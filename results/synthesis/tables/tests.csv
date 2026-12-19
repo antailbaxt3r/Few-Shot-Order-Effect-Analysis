@@ -1,0 +1,22 @@
+id,quantity,value,n
+H1,4-shot cells with odd share above 12/23,19,20
+H1,4-shot cells with whole interval above 12/23,18,20
+H2,"Spearman, odd share vs relative cut in disagreement (all cells)",0.83092325,30
+H4,"Spearman, single-order disagreement vs reduction in pp (all cells)",0.83003337,30
+H3,"rank of reversal among 16 pairings, averaged over cells (1 = best)",1,16
+H3,cells where reversal ranks first,13,20
+H3,cells where reversal ranks in the top three,15,20
+H5,"mean odd share at 4 shots, Qwen2.5-1.5B",0.76005227,4
+H5,"mean odd share at 8 shots, Qwen2.5-1.5B",0.78586461,4
+H5,"mean odd share at 16 shots, Qwen2.5-1.5B",0.76379127,4
+A5,"mean |predicted - actual| disagreement, single (pp)",0.65140115,146
+A5,"mean |predicted - actual| disagreement, random_pair (pp)",0.22733834,146
+A5,"mean |predicted - actual| disagreement, reverse_pair (pp)",0.29313316,146
+X1,model x demonstration-set groups where reversal has lower disagreement,134,146
+X1,groups where 'odd share above 12/23' matches the winner,142,146
+X1,"Spearman, odd share vs relative cut in disagreement (groups)",0.74211485,146
+X2,"Spearman, (24-order minus random-pair accuracy) vs (reverse minus random-pair accuracy) (cells)",0.81535039,30
+X2,cells where both accuracy differences have the same sign,24,30
+X4,"pairings that move both end examples and beat random pairing, averaged over cells",9,9
+X4,"pairings that keep one in place and beat random pairing, averaged over cells",0,7
+X3,cells where reverse beats random pair in disagreement after calibration,25,30

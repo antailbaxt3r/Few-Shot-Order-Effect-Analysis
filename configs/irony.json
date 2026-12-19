@@ -1,0 +1,24 @@
+{
+  "extends": "study.json",
+  "dataset": "cardiffnlp/tweet_eval",
+  "labels": [
+    " sincere",
+    " ironic"
+  ],
+  "task": {
+    "tag": "irony",
+    "files": {
+      "train": "irony/train-00000-of-00001.parquet",
+      "validation": "irony/validation-00000-of-00001.parquet"
+    },
+    "text_column": "text",
+    "label_names": [
+      "non_irony",
+      "irony"
+    ],
+    "fields": [
+      "Tweet",
+      "Tone"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "dataset": "stanfordnlp/sst2",
+  "models": ["Qwen/Qwen2.5-1.5B", "Qwen/Qwen2.5-0.5B"],
+  "data_seed": 20261218,
+  "demo_seeds": [17, 42, 91],
+  "bootstrap_seed": 31415,
+  "pool_size": 1000,
+  "development_size": 100,
+  "evaluation_size": 300,
+  "shots": 4,
+  "labels": [" negative", " positive"],
+  "calibration_text": "N/A",
+  "batch_size": 64,
+  "max_prompt_tokens": 512,
+  "bootstrap_replicates": 2000,
+  "tie_label": 0,
+  "schema_version": 1,
+  "pilot_size": 20,
+  "demo_min_words": 5,
+  "demo_max_words": 40,
+  "precision": "float32",
+  "figure_dpi": 220,
+  "profiles": {
+    "fixture": {
+      "source": "synthetic",
+      "models": ["fixture/deterministic-scorer"],
+      "demo_sets": 1,
+      "query_split": "evaluation",
+      "pool_size": 40,
+      "development_size": 8,
+      "evaluation_size": 8,
+      "pilot_size": 4,
+      "bootstrap_replicates": 200
+    },
+    "pilot": {
+      "models": ["Qwen/Qwen2.5-0.5B"],
+      "demo_sets": 1,
+      "query_split": "pilot"
+    },
+    "core": {
+      "models": ["Qwen/Qwen2.5-1.5B"],
+      "demo_sets": 3,
+      "query_split": "evaluation"
+    },
+    "full": {
+      "models": ["Qwen/Qwen2.5-1.5B", "Qwen/Qwen2.5-0.5B"],
+      "demo_sets": 3,
+      "query_split": "evaluation"
+    },
+    "deep": {
+      "models": ["Qwen/Qwen2.5-1.5B", "Qwen/Qwen2.5-0.5B"],
+      "demo_seeds": [17, 42, 91, 101, 102, 103, 104, 105, 106, 107],
+      "demo_sets": 10,
+      "query_split": "evaluation"
+    },
+    "wide": {
+      "models": ["Qwen/Qwen2.5-3B", "Qwen/Qwen2.5-7B", "HuggingFaceTB/SmolLM2-1.7B"],
+      "demo_sets": 3,
+      "query_split": "evaluation"
+    }
+  }
+}
