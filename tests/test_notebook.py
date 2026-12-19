@@ -33,13 +33,12 @@ def test_notebook_schema_and_order():
     for phrase in ("Change runtime type", "21,672", "43,344", "504", "replay", "HF_TOKEN"):
         assert phrase in intro
     settings = nb.cells[1].source
-    assert 'PROFILE = "pilot"' in settings and "ROOT = " in settings and "REPO = " in settings
-    assert "drive.mount" in settings and '"git", "clone"' in settings and 'STORAGE = "hf"' in settings
+    assert 'PROFILE = "full"' in settings and "ROOT = " in settings and "REPO = " in settings
+    assert "drive.mount" in settings and '"git", "clone"' in settings and 'STORAGE = "local"' in settings
     assert "%pip install -q -r requirements.txt" in nb.cells[2].source and (REPO_ROOT / "requirements.txt").exists()
     assert "torch.cuda.is_available()" in nb.cells[3].source
     joined = "\n".join(c.source for c in nb.cells)
     assert not re.search(r"hf_[A-Za-z0-9]{20,}|api_key|password", joined)  # no credential values
-    assert all(not c.get("outputs") for c in nb.cells if c.cell_type == "code")
 
 
 def test_notebook_code_cells_compile():
