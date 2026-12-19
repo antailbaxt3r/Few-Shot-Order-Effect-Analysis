@@ -64,7 +64,7 @@ python -m order_effect replay --bundle results/analysis/full-5a21858b08dc/replay
 
 - `order_effect/`: data preparation, scoring, analysis and plots
 - `configs/`: settings; `study.json` is the base and the others change the dataset or wording
-- `notebooks/`: Colab notebook
+- `notebooks/`: Colab notebook, saved with the outputs of a complete run of the first study
 - `tests/`: unit tests; `test_gpu.py` needs a GPU
 - `results/`: `analysis/` has the saved scores of each run, `sst2/` the first study, `synthesis/` the second
 
