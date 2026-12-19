@@ -27,7 +27,7 @@ becomes more stable and loses 6.4 points of accuracy, unless its label bias is c
 All tables, figures and compact scores are in `results/`. To rebuild the second study's tables from them:
 
 ```bash
-python -m order_effect synthesize --root results --output results/synthesis
+python -m order_effect synthesize --root results --output recreated/synthesis
 ```
 
 ## Setup
