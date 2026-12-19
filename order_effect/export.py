@@ -14,10 +14,6 @@ import numpy as np
 from .cache import sha256_file
 from .config import REPO_ROOT
 
-SOURCE_ALLOWLIST = ["README.md", "EXPERIMENTS.md", "requirements.txt", "pyproject.toml", ".gitignore", "configs/*.json",
-                    "order_effect/*.py", "notebooks/*.ipynb", "tests/*.py"]
-REQUIRED_SOURCE = ["README.md", "requirements.txt", "pyproject.toml", "configs/study.json",
-                   "order_effect/__main__.py", "notebooks/Order_Effect_Colab.ipynb", "tests/conftest.py"]
 BUNDLE_FORMAT = "order-effect-replay-v1"
 FIGURE_NAMES = ["01_orders", "02_position", "03_cost", "04_stability", "05_examples"]
 _FIXED_TIME = (1980, 1, 1, 0, 0, 0)
@@ -43,26 +39,6 @@ def _write_zip(dest: Path, files: dict[str, Path]) -> None:
             info.external_attr = 0o644 << 16
             info.compress_type = zipfile.ZIP_DEFLATED
             zf.writestr(info, files[name].read_bytes())
-
-
-def package_source(output: Path, repo: Path = REPO_ROOT) -> Path:
-    """Zip the allowlisted source files. The archive never includes itself."""
-    output = Path(output).resolve()
-    if output.suffix != ".zip":
-        raise ValueError("--output must end in .zip")
-    files = {}
-    for pattern in SOURCE_ALLOWLIST:
-        for path in sorted(Path(repo).glob(pattern)):
-            rel = path.relative_to(repo).as_posix()
-            hidden = path.name.startswith(".") and rel != pattern  # e.g. macOS ._* files; .gitignore is listed by name
-            if path.is_file() and path.resolve() != output and not hidden:
-                files[rel] = path
-    missing = [f for f in REQUIRED_SOURCE if f not in files]
-    if missing:
-        raise FileNotFoundError(f"source archive would miss required files: {missing}")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    _write_zip(output, files)
-    return output
 
 
 def safe_extract(archive: Path, dest: Path) -> list[str]:

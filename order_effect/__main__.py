@@ -23,12 +23,6 @@ def _existing_file(value: str) -> Path:
     return path
 
 
-def _zip_path(value: str) -> Path:
-    if not value.endswith(".zip"):
-        raise argparse.ArgumentTypeError("must end in .zip")
-    return Path(value).expanduser()
-
-
 def _plan(args, resolve_precision: bool = False):
     from .experiment import build_plan, prepare
 
@@ -128,13 +122,6 @@ def cmd_synthesize(args) -> int:
     return 0
 
 
-def cmd_package(args) -> int:
-    from .export import package_source
-
-    print(f"source archive: {package_source(args.output)}")
-    return 0
-
-
 def cmd_preview(args) -> int:
     """Split counts, demonstrations, one development prompt and label token IDs."""
     from .experiment import prepare
@@ -193,9 +180,6 @@ def build_parser() -> argparse.ArgumentParser:
     rp.add_argument("--bundle", required=True, type=_existing_file)
     rp.add_argument("--output", required=True, type=_root)
     rp.set_defaults(func=cmd_replay)
-    pk = sub.add_parser("package-source", help="zip the allowlisted source files")
-    pk.add_argument("--output", required=True, type=_zip_path)
-    pk.set_defaults(func=cmd_package)
     return p
 
 

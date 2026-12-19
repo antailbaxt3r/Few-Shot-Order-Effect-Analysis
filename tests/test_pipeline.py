@@ -133,8 +133,6 @@ def test_cli_validation(tmp_path):
     f.write_text("x")
     with pytest.raises(SystemExit):
         main(["status", "--profile", "fixture", "--root", str(f)])
-    with pytest.raises(SystemExit):
-        main(["package-source", "--output", str(tmp_path / "x.tar")])
 
 
 def test_final_export_mechanics(two_runs, tmp_path):
